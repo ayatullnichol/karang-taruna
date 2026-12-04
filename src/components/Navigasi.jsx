@@ -1,7 +1,7 @@
 import { Navbar, Nav, NavDropdown, Button } from "react-bootstrap";
 import { profil } from "../data.js";
 import useSectionAktif from "../hooks/useSectionAktif.js";
-import logo from "../Assets/logo.jpeg";
+import logo from "../Assets/logo.png";
 
 // urutan harus sama dengan urutan bagian di halaman
 const BAGIAN = ["beranda", "tentang", "program", "berita", "kegiatan", "anggota", "kontak"];
