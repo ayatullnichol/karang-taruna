@@ -23,9 +23,10 @@ export default function Footer() {
         <Row className="gy-4 gx-lg-5">
           <Col lg={4} data-muncul>
             <h4 className="judul-footer">LOKASI</h4>
-            <Ratio aspectRatio="16x9" className="peta mx-auto mx-lg-0 mb-3">
-              <iframe title="Peta lokasi sekretariat" loading="lazy" referrerPolicy="no-referrer-when-downgrade"
-                src={`https://www.google.com/maps?q=${encodeURIComponent(profil.petaKata)}&output=embed`} />
+            <Ratio aspectRatio="16x9" className="peta mx-auto mx-lg-0">
+              <iframe title="Peta Mushola Al-Falah di Google Maps" loading="lazy"
+                referrerPolicy="strict-origin-when-cross-origin"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.1575125459335!2d106.75087979999999!3d-6.242962299999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f15e309103bd%3A0x77924a5cca7c207c!2sMushola%20Al%20-%20falah!5e0!3m2!1sid!2sid!4v1796398477183!5m2!1sid!2sid" />
             </Ratio>
             <p className="footer-alamat mb-0">{profil.alamat}</p>
           </Col>
