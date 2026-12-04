@@ -60,7 +60,7 @@ export const kegiatan = [
 // kalau kosong, otomatis dipakai siluet bawaan
 export const anggota = [
   { jabatan: "Pembina", nama: "Anandito Hermawan", foto: "/dito.webp" },
-  { jabatan: "Pembina", nama: "Fazri Ryandra S.I.Kom", foto: "/jri.webp" },
+  { jabatan: "Penasihat", nama: "Fazri Ryandra S.I.Kom", foto: "/jri.webp" },
   { jabatan: "Ketua Katar", nama: "Ihsan Vaness Ravansyah", foto: "/isan.webp" },
   { jabatan: "Wakil Ketua Katar", nama: "Siti Nurhaliza Ridwan", foto: "/lisa.webp" },
   { jabatan: "Sekretaris", nama: "Haliza Putri Nuraini, S.Ak", foto: "/kakute.webp" },
