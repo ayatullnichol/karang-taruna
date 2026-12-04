@@ -59,13 +59,15 @@ export const kegiatan = [
 // foto: taruh file di folder public/ (disarankan foto WebP tanpa latar / potongan setengah badan), lalu tulis "/nama-file.webp"
 // kalau kosong, otomatis dipakai siluet bawaan
 export const anggota = [
+  { jabatan: "Pembina", nama: "Anandito Hermawan", foto: "/dito.webp" },
+  { jabatan: "Pembina", nama: "Fazry Ryandra S.I.Kom", foto: "/jri.webp" },
   { jabatan: "Ketua Katar", nama: "Ihsan Vaness Ravansyah", foto: "/isan.webp" },
-  { jabatan: "Wakil Ketua Katar", nama: "Siti Nurhaliza Ridwan", foto: "" },
-  { jabatan: "Sekretaris", nama: "Haliza Putri Nuraini, SE", foto: "" },
+  { jabatan: "Wakil Ketua Katar", nama: "Siti Nurhaliza Ridwan", foto: "/lisa.webp" },
+  { jabatan: "Sekretaris", nama: "Haliza Putri Nuraini, S.Ak", foto: "/kakute.webp" },
   { jabatan: "Sekretaris", nama: "Ayatull Rahman Nikola", foto: "/ayatul.webp" },
-  { jabatan: "Bendahara", nama: "Syahifah Syahidatun Nisa", foto: "" },
+  { jabatan: "Bendahara", nama: "Syahifah Syahidatun Nisa", foto: "/ipeh.webp" },
   { jabatan: "Bendahara", nama: "Diana Sry Rahayu", foto: "/diana.webp" },
-  { jabatan: "Divisi Humas", nama: "Dzahabiyyah Qurotul Aini", foto: "" },
+  { jabatan: "Divisi Humas", nama: "Dzahabiyyah Qurotul Aini", foto: "/biyah.webp" },
   { jabatan: "Divisi Humas", nama: "Deco Fitiano Helanja", foto: "" },
   { jabatan: "Divisi Humas", nama: "Merrynca Olivi Saputra", foto: "/merin.webp" },
   { jabatan: "Divisi Humas", nama: "Hafizah Khayyirah Lubna", foto: "/pijah.webp" },
